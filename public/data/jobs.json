@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-27T15:44:15Z",
+ "generated_at": "2026-11-27T15:45:38Z",
  "jobs": [
   {
    "id": "8f66d07d11868d1b",
@@ -28,7 +28,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-27T15:44:15Z",
+   "last_verified_at": "2026-11-27T15:45:38Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -94,7 +94,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-27T15:44:15Z",
+   "last_verified_at": "2026-11-27T15:45:38Z",
    "source": "smartrecruiters",
    "source_label": "SmartRecruiters",
    "source_board": "BoschGroup",
@@ -166,7 +166,7 @@
    "posted_at_precision": "day",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-27T15:44:15Z",
+   "last_verified_at": "2026-11-27T15:45:38Z",
    "source": "amazon_jobs",
    "source_label": "Amazon Jobs",
    "source_board": "PHL",
