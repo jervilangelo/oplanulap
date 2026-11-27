@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/oplanulap/favicon.svg" />
+    <meta name="description" content="OplanUlap: fresh junior and entry-level cloud engineering jobs in the Philippines, refreshed three times a day." />
+    <meta name="theme-color" content="#f1f4f8" />
+    <title>OplanUlap · Your next step into the cloud</title>
+    <script>
+      try {
+        const t = JSON.parse(localStorage.getItem("oplanulap.theme") || "null");
+        const dark = t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>OplanUlap needs JavaScript to filter the job list. The raw data is at data/jobs.json.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

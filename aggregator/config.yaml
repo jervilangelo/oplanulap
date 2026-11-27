@@ -1,0 +1,231 @@
+# OplanUlap aggregator configuration. All search criteria, weights and sources live here.
+
+timezone: Asia/Manila
+retention_days: 30          # keep job metadata this long (by posting date, or discovery date when unknown)
+description_excerpt_chars: 280
+max_min_experience_years: 5 # drop roles whose stated minimum experience is above this
+
+# Titles are matched case-insensitively. Tier 1 = the exact roles we are hunting for,
+# tier 2 = core cloud / DevOps / SRE roles, tier 3 = adjacent infrastructure and support roles.
+title_tiers:
+  tier1:
+    - junior cloud engineer
+    - junior aws engineer
+    - aws cloud engineer
+    - cloud engineer i\b
+    - associate cloud engineer
+    - cloud support associate
+    - cloud support engineer
+    - aws cloud support
+    - junior devops
+    - devops associate
+    - associate devops
+    - junior infrastructure engineer
+    - associate infrastructure engineer
+    - infrastructure support engineer
+    - cloud operations engineer
+    - cloud operations associate
+    - junior site reliability
+    - associate site reliability
+    - junior sre
+    - cloud engineer trainee
+    - cloud administrator
+    - junior linux administrator
+    - cloud engineering intern
+    - cloud intern
+  tier2:
+    - cloud engineer
+    - aws engineer
+    - devops
+    - site reliability
+    - \bsre\b
+    - cloud support
+    - cloud operations
+    - cloudops
+    - platform engineer
+    - infrastructure engineer
+    - linux (system )?admin
+    - linux engineer
+    - linux support
+    - systems? administrator
+    - sysadmin
+    - cloud (solutions )?architect.*(early career|associate|junior|graduate)
+  tier3:
+    - infrastructure
+    - systems engineer
+    - network engineer
+    - network operations
+    - \bnoc\b
+    - it support
+    - it service desk
+    - technical support engineer
+    - support engineer
+    - data cent(er|re) (it )?technician
+    - solutions architect.*(early career|associate|graduate)
+    - kubernetes
+    - terraform
+    - \baws\b
+    - azure
+    - \bgcp\b
+    - google cloud
+
+# Adjacent (tier 3) matches are dropped when the title is really a software or data role.
+tier3_exclude:
+  - software
+  - developer
+  - \bdata\b
+  - machine learning
+  - \bml\b
+  - \bai\b
+  - front.?end
+  - back.?end
+  - full.?stack
+  - \bqa\b
+
+# Titles that mean "not this kind of job" even when a keyword above matches.
+title_exclude:
+  - sales
+  - marketing
+  - recruit
+  - account (executive|manager)
+  - business development
+  - salesforce
+  - designer
+  - content
+  - finops analyst
+  - accountant
+  - legal
+  - partner development
+
+# Seniority filter: applied to the job TITLE only (never the description).
+senior_title_terms:
+  - senior
+  - \bsr\.?\b
+  - principal
+  - director
+  - manager
+  - \blead\b
+  - head of
+  - staff
+  - vice president
+  - \bvp\b
+  - chief
+  - distinguished
+  - \bexpert\b
+  - \biii\b
+  - \biv\b
+
+entry_title_terms:
+  - junior
+  - \bjr\.?\b
+  - associate
+  - trainee
+  - intern
+  - internship
+  - graduate
+  - entry
+  - early career
+  - fresh grad
+  - \bi\b
+  - apprentice
+
+# Location filter. A job passes when its location mentions the Philippines (or one of these places),
+# or when it is remote and open to one of the remote regions below.
+ph_places:
+  - philippines
+  - metro manila
+  - makati
+  - taguig
+  - bgc
+  - bonifacio
+  - pasig
+  - mandaluyong
+  - quezon city
+  - manila
+  - alabang
+  - muntinlupa
+  - pasay
+  - paranaque
+  - parañaque
+  - ortigas
+  - cebu
+  - davao
+  - iloilo
+  - clark
+  - laguna
+remote_regions:
+  - philippines
+  - apac
+  - apj
+  - asia
+  - asia pacific
+  - southeast asia
+  - sea
+  - asean
+  - worldwide
+  - anywhere
+  - global
+
+skills:
+  core: [aws, ec2, s3, iam, vpc, lambda, cloudwatch, linux, python, bash, docker, terraform, kubernetes]
+  extra: [networking, ci/cd, github actions, infrastructure as code, technical support, system administration,
+          azure, gcp, ansible, jenkins, git, sql, powershell, windows server, active directory, tcp/ip, dns,
+          prometheus, grafana, helm, cloudformation]
+
+scoring:
+  weights:
+    title: 35
+    entry_level: 25
+    skills: 20
+    recency: 15
+    direct_application: 5
+  min_score: 30            # jobs below this are dropped as irrelevant
+  skills_for_full_marks: 6
+
+sources:
+  amazon_jobs:
+    enabled: true
+    country_codes: [PHL]
+  greenhouse:
+    enabled: true
+    # Verified board tokens (boards-api.greenhouse.io/v1/boards/<token>/jobs) with Manila or remote-APAC roles.
+    boards: [xendit, agoda, binance, okx, coinbase, thunes, canonical, gitlab, grafanalabs, datadog, okta,
+             pagerduty, fastly, vercel, appen, twilio, samsara, alpaca]
+  lever:
+    enabled: true
+    # Verified company slugs (api.lever.co/v0/postings/<slug>).
+    companies: [coins, ninjavan, lalamove, jumpcloud, toptal]
+  ashby:
+    enabled: true
+    # Verified job boards (api.ashbyhq.com/posting-api/job-board/<name>).
+    boards: [airwallex, supabase, temporal, render, 1password, snyk, posthog]
+  smartrecruiters:
+    enabled: true
+    # Verified company identifiers with Philippine postings.
+    companies: [BoschGroup, Canva]
+    country: ph
+  jobicy:
+    enabled: true
+    # Free API; credit Jobicy and link to its job pages. Avoid calling on minute :00.
+    queries:
+      - {geo: philippines}
+      - {geo: apac, industry: admin}
+      - {geo: philippines, industry: admin}
+  remotive:
+    enabled: true
+    # Free API; at most 4 calls a day, so one call per run.
+    category: devops
+  himalayas:
+    # Disabled by default: its terms forbid passing jobs to other aggregators or public feeds,
+    # and its pubDate is a last-updated time rather than an original posting date.
+    enabled: false
+    queries: [cloud, aws, devops, linux, infrastructure]
+    country: PH
+  jsearch:
+    # Optional. Needs the JSEARCH_API_KEY secret (RapidAPI). Skipped when the key is not set.
+    enabled: true
+    requests_per_run: 2
+    date_posted: 3days
+    queries:
+      - junior cloud engineer OR aws engineer OR cloud support in Philippines
+      - junior devops OR site reliability OR infrastructure engineer in Philippines

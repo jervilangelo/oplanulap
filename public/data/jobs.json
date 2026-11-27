@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-11-27T15:34:37Z",
+ "jobs": [
+  {
+   "id": "8f66d07d11868d1b",
+   "source_id": "156583",
+   "title": "Cloud Platform Engineer",
+   "company": "Supabase",
+   "location": "Remote (Anywhere)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": null,
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": "mid",
+   "minimum_experience_years": 5,
+   "description": "About the Role As a Cloud Platform Engineer at Supabase, you’ll join Cloud Engineering, part of Engineering Operations, and shape the foundations that let engineering teams build, ship, and operate infrastructure safely and independently across AWS and GCP. This is a role…",
+   "skills": [
+    "aws",
+    "networking",
+    "infrastructure as code",
+    "gcp",
+    "dns"
+   ],
+   "posted_at": "2026-11-23T03:40:28Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-11-27T15:34:37Z",
+   "last_verified_at": "2026-11-27T15:34:37Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/156583-cloud-platform-engineer",
+   "apply_url": "https://jobicy.com/jobs/156583-cloud-platform-engineer",
+   "direct_application": false,
+   "relevance_score": 49,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 26,
+     "max": 35,
+     "reason": "Core cloud, DevOps or SRE role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 8,
+     "max": 25,
+     "reason": "5 yr minimum stated"
+    },
+    {
+     "factor": "skills",
+     "points": 10,
+     "max": 20,
+     "reason": "5 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 5,
+     "max": 15,
+     "reason": "Posted within 7 days"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 2,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
+  {
+   "id": "6ba34543a9300701",
+   "source_id": "BoschGroup:744000161425919",
+   "title": "IT Service Desk Associate (Level 1) - Urgent Hiring!",
+   "company": "Bosch Group",
+   "location": "Taguig, Philippines",
+   "location_tags": [
+    "Metro Manila",
+    "Taguig"
+   ],
+   "country": "Philippines",
+   "work_arrangement": null,
+   "employment_type": "full_time",
+   "experience_level": "entry",
+   "minimum_experience_years": null,
+   "description": "First Level IT support for a global team. e.g. Microsoft Office, Microsoft Outlook Collect, document, resolve and process user incidents and requests via phone/e-mail/chat Use knowledge base in daily business Frequently communicates with team management about new solutions and…",
+   "skills": [],
+   "posted_at": "2026-11-13T04:32:27Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-11-27T15:34:37Z",
+   "last_verified_at": "2026-11-27T15:34:37Z",
+   "source": "smartrecruiters",
+   "source_label": "SmartRecruiters",
+   "source_board": "BoschGroup",
+   "source_url": "https://jobs.smartrecruiters.com/BoschGroup/744000161425919",
+   "apply_url": "https://jobs.smartrecruiters.com/BoschGroup/744000161425919",
+   "direct_application": true,
+   "relevance_score": 46,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 14,
+     "max": 35,
+     "reason": "Adjacent infrastructure or support role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 25,
+     "max": 25,
+     "reason": "Entry-level title or 0-2 years required"
+    },
+    {
+     "factor": "skills",
+     "points": 0,
+     "max": 20,
+     "reason": "No listed skills matched"
+    },
+    {
+     "factor": "recency",
+     "points": 2,
+     "max": 15,
+     "reason": "Posted more than 7 days ago"
+    },
+    {
+     "factor": "direct_application",
+     "points": 5,
+     "max": 5,
+     "reason": "Apply on the employer's own careers page"
+    }
+   ],
+   "title_tier": 3,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
+  {
+   "id": "55fa75525a900a4e",
+   "source_id": "10599473",
+   "title": "IT Support Assoc II (ONS), IT Services",
+   "company": "Amazon",
+   "location": "Manila, National Capital Region, PHL",
+   "location_tags": [
+    "Manila",
+    "Metro Manila"
+   ],
+   "country": "Philippines",
+   "work_arrangement": null,
+   "employment_type": "full_time",
+   "experience_level": "mid",
+   "minimum_experience_years": 3,
+   "description": "Are you passionate about solving technical challenges and helping people? Do you thrive in a dynamic, high-impact environment? Join Amazon's IT Services team as an ITS Support Associate and be part of the engine that powers Amazon’s seamless operations. We're seeking…",
+   "skills": [
+    "linux",
+    "networking",
+    "technical support",
+    "tcp/ip",
+    "dns"
+   ],
+   "posted_at": "2026-11-09T00:00:00Z",
+   "posted_at_precision": "day",
+   "updated_at": null,
+   "discovered_at": "2026-11-27T15:34:37Z",
+   "last_verified_at": "2026-11-27T15:34:37Z",
+   "source": "amazon_jobs",
+   "source_label": "Amazon Jobs",
+   "source_board": "PHL",
+   "source_url": "https://www.amazon.jobs/en/jobs/10599473/it-support-assoc-ii-ons-it-services",
+   "apply_url": "https://www.amazon.jobs/en/jobs/10599473/it-support-assoc-ii-ons-it-services",
+   "direct_application": true,
+   "relevance_score": 46,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 14,
+     "max": 35,
+     "reason": "Adjacent infrastructure or support role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 15,
+     "max": 25,
+     "reason": "3 yr minimum stated"
+    },
+    {
+     "factor": "skills",
+     "points": 10,
+     "max": 20,
+     "reason": "5 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 2,
+     "max": 15,
+     "reason": "Posted more than 7 days ago"
+    },
+    {
+     "factor": "direct_application",
+     "points": 5,
+     "max": 5,
+     "reason": "Apply on the employer's own careers page"
+    }
+   ],
+   "title_tier": 3,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  }
+ ]
+}
