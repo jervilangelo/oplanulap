@@ -1,7 +1,74 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-28T03:49:54Z",
+ "generated_at": "2026-11-28T12:52:34Z",
  "jobs": [
+  {
+   "id": "7ef6460c86f89d9f",
+   "source_id": "157585",
+   "title": "Support Engineer (APAC - Weekends)",
+   "company": "Supabase",
+   "location": "Remote (APAC)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": null,
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": "mid",
+   "minimum_experience_years": 3,
+   "description": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking…",
+   "skills": [
+    "sql"
+   ],
+   "posted_at": "2026-11-28T03:30:19Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-11-28T12:52:34Z",
+   "last_verified_at": "2026-11-28T12:52:34Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/157585-support-engineer-apac-weekends",
+   "apply_url": "https://jobicy.com/jobs/157585-support-engineer-apac-weekends",
+   "direct_application": false,
+   "relevance_score": 46,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 14,
+     "max": 35,
+     "reason": "Adjacent infrastructure or support role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 15,
+     "max": 25,
+     "reason": "3 yr minimum stated"
+    },
+    {
+     "factor": "skills",
+     "points": 2,
+     "max": 20,
+     "reason": "1 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 3,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
   {
    "id": "8f66d07d11868d1b",
    "source_id": "156583",
@@ -28,7 +95,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-28T03:49:54Z",
+   "last_verified_at": "2026-11-28T12:52:34Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -94,7 +161,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-28T03:49:54Z",
+   "last_verified_at": "2026-11-28T12:52:34Z",
    "source": "smartrecruiters",
    "source_label": "SmartRecruiters",
    "source_board": "BoschGroup",
@@ -166,7 +233,7 @@
    "posted_at_precision": "day",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-28T03:49:54Z",
+   "last_verified_at": "2026-11-28T12:52:34Z",
    "source": "amazon_jobs",
    "source_label": "Amazon Jobs",
    "source_board": "PHL",
