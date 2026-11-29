@@ -1,7 +1,77 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T02:58:34Z",
+ "generated_at": "2026-11-29T13:13:45Z",
  "jobs": [
+  {
+   "id": "4556cbcc4b628c73",
+   "source_id": "151889",
+   "title": "Cloud Support Engineer",
+   "company": "Canonical",
+   "location": "Remote (Anywhere)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": null,
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": null,
+   "minimum_experience_years": null,
+   "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT…",
+   "skills": [
+    "linux",
+    "docker",
+    "kubernetes",
+    "networking"
+   ],
+   "posted_at": "2026-11-29T03:01:03Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-11-29T13:13:45Z",
+   "last_verified_at": "2026-11-29T13:13:45Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/151889-cloud-support-engineer-2",
+   "apply_url": "https://jobicy.com/jobs/151889-cloud-support-engineer-2",
+   "direct_application": false,
+   "relevance_score": 74,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 35,
+     "max": 35,
+     "reason": "Matches a target junior cloud role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 12,
+     "max": 25,
+     "reason": "Experience requirement not stated"
+    },
+    {
+     "factor": "skills",
+     "points": 12,
+     "max": 20,
+     "reason": "4 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 1,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
   {
    "id": "7ef6460c86f89d9f",
    "source_id": "157585",
@@ -24,14 +94,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-28T12:52:34Z",
-   "last_verified_at": "2026-11-29T02:58:34Z",
+   "last_verified_at": "2026-11-29T13:13:45Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/157585-support-engineer-apac-weekends",
    "apply_url": "https://jobicy.com/jobs/157585-support-engineer-apac-weekends",
    "direct_application": false,
-   "relevance_score": 46,
+   "relevance_score": 43,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -53,9 +123,9 @@
     },
     {
      "factor": "recency",
-     "points": 15,
+     "points": 12,
      "max": 15,
-     "reason": "Posted within 24 hours"
+     "reason": "Posted within 48 hours"
     },
     {
      "factor": "direct_application",
@@ -95,7 +165,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-29T02:58:34Z",
+   "last_verified_at": "2026-11-29T13:13:45Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -161,7 +231,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-29T02:58:34Z",
+   "last_verified_at": "2026-11-29T13:13:45Z",
    "source": "smartrecruiters",
    "source_label": "SmartRecruiters",
    "source_board": "BoschGroup",
@@ -233,7 +303,7 @@
    "posted_at_precision": "day",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-29T02:58:34Z",
+   "last_verified_at": "2026-11-29T13:13:45Z",
    "source": "amazon_jobs",
    "source_label": "Amazon Jobs",
    "source_board": "PHL",
