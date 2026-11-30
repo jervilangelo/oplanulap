@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T18:39:42Z",
+ "generated_at": "2026-11-30T03:20:11Z",
  "jobs": [
   {
    "id": "4556cbcc4b628c73",
@@ -27,14 +27,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-29T13:13:45Z",
-   "last_verified_at": "2026-11-29T18:39:42Z",
+   "last_verified_at": "2026-11-30T03:20:11Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/151889-cloud-support-engineer-2",
    "apply_url": "https://jobicy.com/jobs/151889-cloud-support-engineer-2",
    "direct_application": false,
-   "relevance_score": 74,
+   "relevance_score": 71,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -56,9 +56,9 @@
     },
     {
      "factor": "recency",
-     "points": 15,
+     "points": 12,
      "max": 15,
-     "reason": "Posted within 24 hours"
+     "reason": "Posted within 48 hours"
     },
     {
      "factor": "direct_application",
@@ -94,7 +94,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-28T12:52:34Z",
-   "last_verified_at": "2026-11-29T18:39:42Z",
+   "last_verified_at": "2026-11-30T03:20:11Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -165,7 +165,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-29T18:39:42Z",
+   "last_verified_at": "2026-11-30T03:20:11Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -231,7 +231,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-29T18:39:42Z",
+   "last_verified_at": "2026-11-30T03:20:11Z",
    "source": "smartrecruiters",
    "source_label": "SmartRecruiters",
    "source_board": "BoschGroup",
@@ -303,7 +303,7 @@
    "posted_at_precision": "day",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-29T18:39:42Z",
+   "last_verified_at": "2026-11-30T03:20:11Z",
    "source": "amazon_jobs",
    "source_label": "Amazon Jobs",
    "source_board": "PHL",
