@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T22:29:39Z",
+ "generated_at": "2026-12-02T07:52:24Z",
  "jobs": [
   {
    "id": "4556cbcc4b628c73",
@@ -27,14 +27,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-29T13:13:45Z",
-   "last_verified_at": "2026-12-01T22:29:39Z",
+   "last_verified_at": "2026-12-02T07:52:24Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/151889-cloud-support-engineer-2",
    "apply_url": "https://jobicy.com/jobs/151889-cloud-support-engineer-2",
    "direct_application": false,
-   "relevance_score": 68,
+   "relevance_score": 64,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -56,9 +56,9 @@
     },
     {
      "factor": "recency",
-     "points": 9,
+     "points": 5,
      "max": 15,
-     "reason": "Posted within 72 hours"
+     "reason": "Posted within 7 days"
     },
     {
      "factor": "direct_application",
@@ -94,7 +94,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-28T12:52:34Z",
-   "last_verified_at": "2026-12-01T22:29:39Z",
+   "last_verified_at": "2026-12-02T07:52:24Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -303,7 +303,7 @@
    "posted_at_precision": "day",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-12-01T22:29:39Z",
+   "last_verified_at": "2026-12-02T07:52:24Z",
    "source": "amazon_jobs",
    "source_label": "Amazon Jobs",
    "source_board": "PHL",
