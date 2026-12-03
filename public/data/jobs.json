@@ -1,7 +1,77 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T12:30:52Z",
+ "generated_at": "2026-12-03T21:28:49Z",
  "jobs": [
+  {
+   "id": "dc3769cc58ee5fa0",
+   "source_id": "166686",
+   "title": "Site Reliability Engineer - SWE",
+   "company": "RevenueCat",
+   "location": "Remote (APAC, EMEA, LATAM, Canada, USA)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": null,
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": "mid",
+   "minimum_experience_years": 5,
+   "description": "RevenueCat gives app businesses the infrastructure and tools to build, run, and improve their monetization. Since graduating from YC's S18 batch, we've grown into the default monetization platform for mobile. We're in 50%+ of newly shipped subscription apps, we process $18B+ in…",
+   "skills": [
+    "aws",
+    "python",
+    "prometheus",
+    "grafana"
+   ],
+   "posted_at": "2026-12-03T15:28:21Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-12-03T21:28:49Z",
+   "last_verified_at": "2026-12-03T21:28:49Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/166686-site-reliability-engineer-swe",
+   "apply_url": "https://jobicy.com/jobs/166686-site-reliability-engineer-swe",
+   "direct_application": false,
+   "relevance_score": 59,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 26,
+     "max": 35,
+     "reason": "Core cloud, DevOps or SRE role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 8,
+     "max": 25,
+     "reason": "5 yr minimum stated"
+    },
+    {
+     "factor": "skills",
+     "points": 10,
+     "max": 20,
+     "reason": "4 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 2,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
   {
    "id": "4556cbcc4b628c73",
    "source_id": "151889",
@@ -27,7 +97,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-29T13:13:45Z",
-   "last_verified_at": "2026-12-03T12:30:52Z",
+   "last_verified_at": "2026-12-03T21:28:49Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -94,7 +164,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-28T12:52:34Z",
-   "last_verified_at": "2026-12-03T12:30:52Z",
+   "last_verified_at": "2026-12-03T21:28:49Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -303,7 +373,7 @@
    "posted_at_precision": "day",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-12-03T12:30:52Z",
+   "last_verified_at": "2026-12-03T21:28:49Z",
    "source": "amazon_jobs",
    "source_label": "Amazon Jobs",
    "source_board": "PHL",
