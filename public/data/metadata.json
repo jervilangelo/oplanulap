@@ -6,8 +6,8 @@
   "7 4 * * *",
   "7 10 * * *"
  ],
- "last_attempted_sync": "2026-12-04T05:07:30Z",
- "last_successful_sync": "2026-12-04T05:07:30Z",
+ "last_attempted_sync": "2026-12-04T10:59:42Z",
+ "last_successful_sync": "2026-12-04T10:59:42Z",
  "sync_status": "success",
  "enabled_sources": [
   "amazon_jobs",
@@ -24,23 +24,23 @@
    "label": "Amazon Jobs",
    "enabled": true,
    "status": "ok",
-   "retrieved": 26,
+   "retrieved": 25,
    "kept": 0,
-   "duration_ms": 315,
+   "duration_ms": 767,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-04T05:07:30Z"
+   "last_success": "2026-12-04T10:59:42Z"
   },
   "greenhouse": {
    "label": "Greenhouse",
    "enabled": true,
    "status": "ok",
-   "retrieved": 3412,
+   "retrieved": 3396,
    "kept": 0,
-   "duration_ms": 6240,
+   "duration_ms": 5780,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-04T05:07:30Z"
+   "last_success": "2026-12-04T10:59:42Z"
   },
   "lever": {
    "label": "Lever",
@@ -48,10 +48,10 @@
    "status": "ok",
    "retrieved": 410,
    "kept": 0,
-   "duration_ms": 1917,
+   "duration_ms": 10181,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-04T05:07:30Z"
+   "last_success": "2026-12-04T10:59:42Z"
   },
   "ashby": {
    "label": "Ashby",
@@ -59,10 +59,10 @@
    "status": "ok",
    "retrieved": 846,
    "kept": 0,
-   "duration_ms": 532,
+   "duration_ms": 630,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-04T05:07:30Z"
+   "last_success": "2026-12-04T10:59:42Z"
   },
   "smartrecruiters": {
    "label": "SmartRecruiters",
@@ -70,32 +70,32 @@
    "status": "ok",
    "retrieved": 8,
    "kept": 0,
-   "duration_ms": 708,
+   "duration_ms": 647,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-04T05:07:30Z"
+   "last_success": "2026-12-04T10:59:42Z"
   },
   "jobicy": {
    "label": "Jobicy",
    "enabled": true,
    "status": "ok",
-   "retrieved": 57,
+   "retrieved": 86,
    "kept": 3,
-   "duration_ms": 869,
+   "duration_ms": 988,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-04T05:07:30Z"
+   "last_success": "2026-12-04T10:59:42Z"
   },
   "remotive": {
    "label": "Remotive",
    "enabled": true,
    "status": "ok",
-   "retrieved": 15,
+   "retrieved": 16,
    "kept": 0,
-   "duration_ms": 88,
+   "duration_ms": 134,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-04T05:07:30Z"
+   "last_success": "2026-12-04T10:59:42Z"
   },
   "himalayas": {
    "label": "Himalayas",
@@ -121,9 +121,9 @@
   }
  },
  "source_errors": [],
- "total_retrieved": 4774,
+ "total_retrieved": 4787,
  "filter_rejections": {
-  "title_not_relevant": 4570,
+  "title_not_relevant": 4583,
   "senior_title": 110,
   "missing_fields": 16,
   "location_not_ph": 49,
