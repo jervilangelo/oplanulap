@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T18:56:18Z",
+ "generated_at": "2026-12-05T03:33:39Z",
  "jobs": [
   {
    "id": "dc3769cc58ee5fa0",
@@ -27,7 +27,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-03T21:28:49Z",
-   "last_verified_at": "2026-12-04T18:56:18Z",
+   "last_verified_at": "2026-12-05T03:33:39Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -97,7 +97,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-29T13:13:45Z",
-   "last_verified_at": "2026-12-04T18:56:18Z",
+   "last_verified_at": "2026-12-05T03:33:39Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -205,7 +205,7 @@
     }
    ],
    "title_tier": 3,
-   "listing_status": "active",
+   "listing_status": "unverified",
    "closed_at": null,
    "also_listed_on": []
   },
