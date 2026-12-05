@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T13:13:00Z",
+ "generated_at": "2026-12-05T18:44:24Z",
  "jobs": [
   {
    "id": "dc3769cc58ee5fa0",
@@ -27,14 +27,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-03T21:28:49Z",
-   "last_verified_at": "2026-12-05T13:13:00Z",
+   "last_verified_at": "2026-12-05T18:44:24Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/166686-site-reliability-engineer-swe",
    "apply_url": "https://jobicy.com/jobs/166686-site-reliability-engineer-swe",
    "direct_application": false,
-   "relevance_score": 56,
+   "relevance_score": 53,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -56,9 +56,9 @@
     },
     {
      "factor": "recency",
-     "points": 12,
+     "points": 9,
      "max": 15,
-     "reason": "Posted within 48 hours"
+     "reason": "Posted within 72 hours"
     },
     {
      "factor": "direct_application",
@@ -97,7 +97,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-11-29T13:13:45Z",
-   "last_verified_at": "2026-12-05T13:13:00Z",
+   "last_verified_at": "2026-12-05T18:44:24Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
