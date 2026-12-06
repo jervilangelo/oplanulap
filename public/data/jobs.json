@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T18:44:24Z",
+ "generated_at": "2026-12-06T03:09:44Z",
  "jobs": [
   {
    "id": "dc3769cc58ee5fa0",
@@ -27,7 +27,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-03T21:28:49Z",
-   "last_verified_at": "2026-12-05T18:44:24Z",
+   "last_verified_at": "2026-12-06T03:09:44Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -138,7 +138,7 @@
     }
    ],
    "title_tier": 1,
-   "listing_status": "active",
+   "listing_status": "unverified",
    "closed_at": null,
    "also_listed_on": []
   },
