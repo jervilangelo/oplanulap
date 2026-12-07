@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T18:40:14Z",
+ "generated_at": "2026-12-07T03:19:27Z",
  "jobs": [
   {
    "id": "dc3769cc58ee5fa0",
@@ -27,7 +27,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-03T21:28:49Z",
-   "last_verified_at": "2026-12-06T18:40:14Z",
+   "last_verified_at": "2026-12-07T03:19:27Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
