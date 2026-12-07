@@ -1,7 +1,81 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T03:19:27Z",
+ "generated_at": "2026-12-07T15:02:33Z",
  "jobs": [
+  {
+   "id": "47f7dbca80c870ee",
+   "source_id": "159366",
+   "title": "Platform Engineer, Edge & Networking",
+   "company": "Supabase",
+   "location": "Remote (Anywhere)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": null,
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": "mid",
+   "minimum_experience_years": 5,
+   "description": "Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. We are seeking a…",
+   "skills": [
+    "aws",
+    "networking",
+    "ci/cd",
+    "infrastructure as code",
+    "azure",
+    "gcp",
+    "tcp/ip",
+    "dns"
+   ],
+   "posted_at": "2026-12-07T04:04:32Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-12-07T15:02:33Z",
+   "last_verified_at": "2026-12-07T15:02:33Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
+   "apply_url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
+   "direct_application": false,
+   "relevance_score": 64,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 26,
+     "max": 35,
+     "reason": "Core cloud, DevOps or SRE role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 8,
+     "max": 25,
+     "reason": "5 yr minimum stated"
+    },
+    {
+     "factor": "skills",
+     "points": 15,
+     "max": 20,
+     "reason": "8 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 2,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
   {
    "id": "dc3769cc58ee5fa0",
    "source_id": "166686",
@@ -27,7 +101,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-03T21:28:49Z",
-   "last_verified_at": "2026-12-07T03:19:27Z",
+   "last_verified_at": "2026-12-07T15:02:33Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -373,7 +447,7 @@
    "posted_at_precision": "day",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-12-03T21:28:49Z",
+   "last_verified_at": "2026-12-07T15:02:33Z",
    "source": "amazon_jobs",
    "source_label": "Amazon Jobs",
    "source_board": "PHL",
@@ -414,8 +488,8 @@
     }
    ],
    "title_tier": 3,
-   "listing_status": "closed",
-   "closed_at": "2026-12-04T05:07:30Z",
+   "listing_status": "active",
+   "closed_at": null,
    "also_listed_on": []
   }
  ]
