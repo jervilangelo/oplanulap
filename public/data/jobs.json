@@ -1,7 +1,76 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T07:35:04Z",
+ "generated_at": "2026-12-08T15:24:33Z",
  "jobs": [
+  {
+   "id": "132dc87199e60327",
+   "source_id": "168057",
+   "title": "QA Automation & DevOps Specialist",
+   "company": "Foundry for Good",
+   "location": "Remote (Philippines)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": "Philippines",
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": null,
+   "minimum_experience_years": null,
+   "description": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing…",
+   "skills": [
+    "ci/cd",
+    "github actions",
+    "jenkins"
+   ],
+   "posted_at": "2026-12-08T12:17:52Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-12-08T15:24:33Z",
+   "last_verified_at": "2026-12-08T15:24:33Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
+   "apply_url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
+   "direct_application": false,
+   "relevance_score": 58,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 26,
+     "max": 35,
+     "reason": "Core cloud, DevOps or SRE role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 12,
+     "max": 25,
+     "reason": "Experience requirement not stated"
+    },
+    {
+     "factor": "skills",
+     "points": 5,
+     "max": 20,
+     "reason": "3 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 2,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
   {
    "id": "47f7dbca80c870ee",
    "source_id": "159366",
@@ -31,7 +100,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-07T15:02:33Z",
-   "last_verified_at": "2026-12-08T07:35:04Z",
+   "last_verified_at": "2026-12-08T15:24:33Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -101,7 +170,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-03T21:28:49Z",
-   "last_verified_at": "2026-12-08T07:35:04Z",
+   "last_verified_at": "2026-12-08T15:24:33Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -447,7 +516,7 @@
    "posted_at_precision": "day",
    "updated_at": null,
    "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-12-08T07:35:04Z",
+   "last_verified_at": "2026-12-08T15:24:33Z",
    "source": "amazon_jobs",
    "source_label": "Amazon Jobs",
    "source_board": "PHL",
