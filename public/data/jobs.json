@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T21:53:34Z",
+ "generated_at": "2026-12-09T06:38:13Z",
  "jobs": [
   {
    "id": "132dc87199e60327",
@@ -26,7 +26,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-08T15:24:33Z",
-   "last_verified_at": "2026-12-08T21:53:34Z",
+   "last_verified_at": "2026-12-09T06:38:13Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -100,14 +100,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-07T15:02:33Z",
-   "last_verified_at": "2026-12-08T21:53:34Z",
+   "last_verified_at": "2026-12-09T06:38:13Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
    "apply_url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
    "direct_application": false,
-   "relevance_score": 61,
+   "relevance_score": 58,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -129,9 +129,9 @@
     },
     {
      "factor": "recency",
-     "points": 12,
+     "points": 9,
      "max": 15,
-     "reason": "Posted within 48 hours"
+     "reason": "Posted within 72 hours"
     },
     {
      "factor": "direct_application",
@@ -170,7 +170,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-03T21:28:49Z",
-   "last_verified_at": "2026-12-08T21:53:34Z",
+   "last_verified_at": "2026-12-09T06:38:13Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -487,78 +487,6 @@
    "title_tier": 3,
    "listing_status": "closed",
    "closed_at": "2026-12-01T10:43:22Z",
-   "also_listed_on": []
-  },
-  {
-   "id": "55fa75525a900a4e",
-   "source_id": "10599473",
-   "title": "IT Support Assoc II (ONS), IT Services",
-   "company": "Amazon",
-   "location": "Manila, National Capital Region, PHL",
-   "location_tags": [
-    "Manila",
-    "Metro Manila"
-   ],
-   "country": "Philippines",
-   "work_arrangement": null,
-   "employment_type": "full_time",
-   "experience_level": "mid",
-   "minimum_experience_years": 3,
-   "description": "Are you passionate about solving technical challenges and helping people? Do you thrive in a dynamic, high-impact environment? Join Amazon's IT Services team as an ITS Support Associate and be part of the engine that powers Amazon’s seamless operations. We're seeking…",
-   "skills": [
-    "linux",
-    "networking",
-    "technical support",
-    "tcp/ip",
-    "dns"
-   ],
-   "posted_at": "2026-11-09T00:00:00Z",
-   "posted_at_precision": "day",
-   "updated_at": null,
-   "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-12-08T21:53:34Z",
-   "source": "amazon_jobs",
-   "source_label": "Amazon Jobs",
-   "source_board": "PHL",
-   "source_url": "https://www.amazon.jobs/en/jobs/10599473/it-support-assoc-ii-ons-it-services",
-   "apply_url": "https://www.amazon.jobs/en/jobs/10599473/it-support-assoc-ii-ons-it-services",
-   "direct_application": true,
-   "relevance_score": 46,
-   "relevance_breakdown": [
-    {
-     "factor": "title",
-     "points": 14,
-     "max": 35,
-     "reason": "Adjacent infrastructure or support role"
-    },
-    {
-     "factor": "entry_level",
-     "points": 15,
-     "max": 25,
-     "reason": "3 yr minimum stated"
-    },
-    {
-     "factor": "skills",
-     "points": 10,
-     "max": 20,
-     "reason": "5 relevant skills mentioned"
-    },
-    {
-     "factor": "recency",
-     "points": 2,
-     "max": 15,
-     "reason": "Posted more than 7 days ago"
-    },
-    {
-     "factor": "direct_application",
-     "points": 5,
-     "max": 5,
-     "reason": "Apply on the employer's own careers page"
-    }
-   ],
-   "title_tier": 3,
-   "listing_status": "active",
-   "closed_at": null,
    "also_listed_on": []
   }
  ]
