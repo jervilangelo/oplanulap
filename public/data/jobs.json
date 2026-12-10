@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T00:48:10Z",
+ "generated_at": "2026-12-10T10:19:07Z",
  "jobs": [
   {
    "id": "132dc87199e60327",
@@ -26,7 +26,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-08T15:24:33Z",
-   "last_verified_at": "2026-12-10T00:48:10Z",
+   "last_verified_at": "2026-12-10T10:19:07Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -100,14 +100,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-07T15:02:33Z",
-   "last_verified_at": "2026-12-10T00:48:10Z",
+   "last_verified_at": "2026-12-10T10:19:07Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
    "apply_url": "https://jobicy.com/jobs/159366-platform-engineer-edge-networking",
    "direct_application": false,
-   "relevance_score": 58,
+   "relevance_score": 54,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -129,9 +129,9 @@
     },
     {
      "factor": "recency",
-     "points": 9,
+     "points": 5,
      "max": 15,
-     "reason": "Posted within 72 hours"
+     "reason": "Posted within 7 days"
     },
     {
      "factor": "direct_application",
@@ -170,7 +170,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-03T21:28:49Z",
-   "last_verified_at": "2026-12-10T00:48:10Z",
+   "last_verified_at": "2026-12-10T10:19:07Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
