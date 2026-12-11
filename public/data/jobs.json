@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T11:31:10Z",
+ "generated_at": "2026-12-11T20:43:03Z",
  "jobs": [
   {
    "id": "3e892eca8ed0d847",
@@ -25,7 +25,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-11T11:31:10Z",
-   "last_verified_at": "2026-12-11T11:31:10Z",
+   "last_verified_at": "2026-12-11T20:43:03Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -94,14 +94,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-08T15:24:33Z",
-   "last_verified_at": "2026-12-11T11:31:10Z",
+   "last_verified_at": "2026-12-11T20:43:03Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
    "apply_url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
    "direct_application": false,
-   "relevance_score": 52,
+   "relevance_score": 48,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -123,9 +123,9 @@
     },
     {
      "factor": "recency",
-     "points": 9,
+     "points": 5,
      "max": 15,
-     "reason": "Posted within 72 hours"
+     "reason": "Posted within 7 days"
     },
     {
      "factor": "direct_application",
@@ -168,7 +168,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-07T15:02:33Z",
-   "last_verified_at": "2026-12-11T11:31:10Z",
+   "last_verified_at": "2026-12-11T20:43:03Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
