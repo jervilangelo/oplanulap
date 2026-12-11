@@ -1,7 +1,75 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T03:17:37Z",
+ "generated_at": "2026-12-11T11:31:10Z",
  "jobs": [
+  {
+   "id": "3e892eca8ed0d847",
+   "source_id": "161075",
+   "title": "Technical Support Engineer",
+   "company": "Clipboard",
+   "location": "Remote (APAC)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": null,
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": null,
+   "minimum_experience_years": null,
+   "description": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial…",
+   "skills": [
+    "technical support",
+    "sql"
+   ],
+   "posted_at": "2026-12-11T03:23:44Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-12-11T11:31:10Z",
+   "last_verified_at": "2026-12-11T11:31:10Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/161075-technical-support-engineer-8",
+   "apply_url": "https://jobicy.com/jobs/161075-technical-support-engineer-8",
+   "direct_application": false,
+   "relevance_score": 44,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 14,
+     "max": 35,
+     "reason": "Adjacent infrastructure or support role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 12,
+     "max": 25,
+     "reason": "Experience requirement not stated"
+    },
+    {
+     "factor": "skills",
+     "points": 3,
+     "max": 20,
+     "reason": "2 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 3,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
   {
    "id": "132dc87199e60327",
    "source_id": "168057",
@@ -26,7 +94,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-08T15:24:33Z",
-   "last_verified_at": "2026-12-11T03:17:37Z",
+   "last_verified_at": "2026-12-11T11:31:10Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -100,7 +168,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-07T15:02:33Z",
-   "last_verified_at": "2026-12-11T03:17:37Z",
+   "last_verified_at": "2026-12-11T11:31:10Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
