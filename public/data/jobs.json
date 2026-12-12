@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T03:13:19Z",
+ "generated_at": "2026-12-12T11:48:51Z",
  "jobs": [
   {
    "id": "3e892eca8ed0d847",
@@ -25,14 +25,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-11T11:31:10Z",
-   "last_verified_at": "2026-12-12T03:13:19Z",
+   "last_verified_at": "2026-12-12T11:48:51Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/161075-technical-support-engineer-8",
    "apply_url": "https://jobicy.com/jobs/161075-technical-support-engineer-8",
    "direct_application": false,
-   "relevance_score": 44,
+   "relevance_score": 41,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -54,9 +54,9 @@
     },
     {
      "factor": "recency",
-     "points": 15,
+     "points": 12,
      "max": 15,
-     "reason": "Posted within 24 hours"
+     "reason": "Posted within 48 hours"
     },
     {
      "factor": "direct_application",
@@ -94,7 +94,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-08T15:24:33Z",
-   "last_verified_at": "2026-12-12T03:13:19Z",
+   "last_verified_at": "2026-12-12T11:48:51Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -168,7 +168,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-07T15:02:33Z",
-   "last_verified_at": "2026-12-12T03:13:19Z",
+   "last_verified_at": "2026-12-12T11:48:51Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
