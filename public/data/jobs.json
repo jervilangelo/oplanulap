@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T11:48:51Z",
+ "generated_at": "2026-12-12T19:29:15Z",
  "jobs": [
   {
    "id": "3e892eca8ed0d847",
@@ -25,7 +25,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-11T11:31:10Z",
-   "last_verified_at": "2026-12-12T11:48:51Z",
+   "last_verified_at": "2026-12-12T19:29:15Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -94,7 +94,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-08T15:24:33Z",
-   "last_verified_at": "2026-12-12T11:48:51Z",
+   "last_verified_at": "2026-12-12T19:29:15Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -168,7 +168,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-07T15:02:33Z",
-   "last_verified_at": "2026-12-12T11:48:51Z",
+   "last_verified_at": "2026-12-12T19:29:15Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
