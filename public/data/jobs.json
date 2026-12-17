@@ -1,7 +1,76 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T02:14:36Z",
+ "generated_at": "2026-12-17T10:53:42Z",
  "jobs": [
+  {
+   "id": "5b8a7863c8bfc6d1",
+   "source_id": "145994",
+   "title": "Dedicated Linux Desktop & Devices Support Engineer, Singapore",
+   "company": "Canonical",
+   "location": "Remote (APAC)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": null,
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": null,
+   "minimum_experience_years": null,
+   "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT…",
+   "skills": [
+    "linux",
+    "networking",
+    "technical support"
+   ],
+   "posted_at": "2026-12-17T02:41:23Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-12-17T10:53:42Z",
+   "last_verified_at": "2026-12-17T10:53:42Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore",
+   "apply_url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore",
+   "direct_application": false,
+   "relevance_score": 48,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 14,
+     "max": 35,
+     "reason": "Adjacent infrastructure or support role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 12,
+     "max": 25,
+     "reason": "Experience requirement not stated"
+    },
+    {
+     "factor": "skills",
+     "points": 7,
+     "max": 20,
+     "reason": "3 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 3,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
   {
    "id": "3e892eca8ed0d847",
    "source_id": "161075",
@@ -66,7 +135,7 @@
     }
    ],
    "title_tier": 3,
-   "listing_status": "active",
+   "listing_status": "unverified",
    "closed_at": null,
    "also_listed_on": []
   },
