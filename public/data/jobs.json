@@ -1,7 +1,79 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T01:24:27Z",
+ "generated_at": "2026-12-18T10:27:57Z",
  "jobs": [
+  {
+   "id": "ce414213231f800b",
+   "source_id": "162979",
+   "title": "Platform Engineer - Compute",
+   "company": "Supabase",
+   "location": "Remote (Anywhere)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": null,
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": "mid",
+   "minimum_experience_years": 5,
+   "description": "About the Role We are seeking a platform engineer to join our Compute team. This team owns the critical systems that power project provisioning, scaling, and the compute that our users rely on every day. You’ll work on the core platform that ensures Supabase can seamlessly scale…",
+   "skills": [
+    "aws",
+    "kubernetes",
+    "networking",
+    "infrastructure as code",
+    "azure",
+    "gcp"
+   ],
+   "posted_at": "2026-12-18T02:30:41Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-12-18T10:27:57Z",
+   "last_verified_at": "2026-12-18T10:27:57Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+   "apply_url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+   "direct_application": false,
+   "relevance_score": 62,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 26,
+     "max": 35,
+     "reason": "Core cloud, DevOps or SRE role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 8,
+     "max": 25,
+     "reason": "5 yr minimum stated"
+    },
+    {
+     "factor": "skills",
+     "points": 13,
+     "max": 20,
+     "reason": "6 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 2,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
   {
    "id": "5b8a7863c8bfc6d1",
    "source_id": "145994",
@@ -26,14 +98,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-17T10:53:42Z",
-   "last_verified_at": "2026-12-18T01:24:27Z",
+   "last_verified_at": "2026-12-18T10:27:57Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore",
    "apply_url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore",
    "direct_application": false,
-   "relevance_score": 48,
+   "relevance_score": 45,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -55,9 +127,9 @@
     },
     {
      "factor": "recency",
-     "points": 15,
+     "points": 12,
      "max": 15,
-     "reason": "Posted within 24 hours"
+     "reason": "Posted within 48 hours"
     },
     {
      "factor": "direct_application",
