@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-19T01:11:25Z",
+ "generated_at": "2026-12-19T09:57:53Z",
  "jobs": [
   {
    "id": "ce414213231f800b",
@@ -29,14 +29,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-18T10:27:57Z",
-   "last_verified_at": "2026-12-19T01:11:25Z",
+   "last_verified_at": "2026-12-19T09:57:53Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
    "apply_url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
    "direct_application": false,
-   "relevance_score": 62,
+   "relevance_score": 59,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -58,9 +58,9 @@
     },
     {
      "factor": "recency",
-     "points": 15,
+     "points": 12,
      "max": 15,
-     "reason": "Posted within 24 hours"
+     "reason": "Posted within 48 hours"
     },
     {
      "factor": "direct_application",
@@ -98,14 +98,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-17T10:53:42Z",
-   "last_verified_at": "2026-12-19T01:11:25Z",
+   "last_verified_at": "2026-12-19T09:57:53Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore",
    "apply_url": "https://jobicy.com/jobs/145994-dedicated-linux-desktop-devices-support-engineer-singapore",
    "direct_application": false,
-   "relevance_score": 45,
+   "relevance_score": 42,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -127,9 +127,9 @@
     },
     {
      "factor": "recency",
-     "points": 12,
+     "points": 9,
      "max": 15,
-     "reason": "Posted within 48 hours"
+     "reason": "Posted within 72 hours"
     },
     {
      "factor": "direct_application",
