@@ -1,7 +1,147 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T03:15:18Z",
+ "generated_at": "2026-12-22T11:22:25Z",
  "jobs": [
+  {
+   "id": "ae82a666176f21e3",
+   "source_id": "156249",
+   "title": "Database Support Engineer (Japanese Speaking)",
+   "company": "Supabase",
+   "location": "Remote (APAC)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": null,
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": "entry",
+   "minimum_experience_years": null,
+   "description": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth…",
+   "skills": [
+    "aws",
+    "linux",
+    "technical support",
+    "sql"
+   ],
+   "posted_at": "2026-12-22T02:38:00Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-12-22T11:22:25Z",
+   "last_verified_at": "2026-12-22T11:22:25Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking",
+   "apply_url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking",
+   "direct_application": false,
+   "relevance_score": 64,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 14,
+     "max": 35,
+     "reason": "Adjacent infrastructure or support role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 25,
+     "max": 25,
+     "reason": "Entry-level title or 0-2 years required"
+    },
+    {
+     "factor": "skills",
+     "points": 10,
+     "max": 20,
+     "reason": "4 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 3,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
+  {
+   "id": "cde411b0e7aedf27",
+   "source_id": "151014",
+   "title": "Associate Linux Support Engineer",
+   "company": "Canonical",
+   "location": "Remote (Anywhere)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": null,
+   "work_arrangement": "remote",
+   "employment_type": "full_time",
+   "experience_level": "entry",
+   "minimum_experience_years": null,
+   "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT…",
+   "skills": [
+    "linux",
+    "bash",
+    "networking",
+    "technical support"
+   ],
+   "posted_at": "2026-12-22T02:36:47Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-12-22T11:22:25Z",
+   "last_verified_at": "2026-12-22T11:22:25Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
+   "apply_url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
+   "direct_application": false,
+   "relevance_score": 76,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 26,
+     "max": 35,
+     "reason": "Core cloud, DevOps or SRE role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 25,
+     "max": 25,
+     "reason": "Entry-level title or 0-2 years required"
+    },
+    {
+     "factor": "skills",
+     "points": 10,
+     "max": 20,
+     "reason": "4 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 2,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
   {
    "id": "ce414213231f800b",
    "source_id": "162979",
@@ -29,7 +169,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-18T10:27:57Z",
-   "last_verified_at": "2026-12-22T03:15:18Z",
+   "last_verified_at": "2026-12-22T11:22:25Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -98,7 +238,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-17T10:53:42Z",
-   "last_verified_at": "2026-12-22T03:15:18Z",
+   "last_verified_at": "2026-12-22T11:22:25Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
