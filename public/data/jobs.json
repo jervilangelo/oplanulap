@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T02:08:28Z",
+ "generated_at": "2026-12-23T11:22:07Z",
  "jobs": [
   {
    "id": "ae82a666176f21e3",
@@ -27,14 +27,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-22T11:22:25Z",
-   "last_verified_at": "2026-12-23T02:08:28Z",
+   "last_verified_at": "2026-12-23T11:22:07Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking",
    "apply_url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking",
    "direct_application": false,
-   "relevance_score": 64,
+   "relevance_score": 61,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -56,9 +56,9 @@
     },
     {
      "factor": "recency",
-     "points": 15,
+     "points": 12,
      "max": 15,
-     "reason": "Posted within 24 hours"
+     "reason": "Posted within 48 hours"
     },
     {
      "factor": "direct_application",
@@ -97,14 +97,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-22T11:22:25Z",
-   "last_verified_at": "2026-12-23T02:08:28Z",
+   "last_verified_at": "2026-12-23T11:22:07Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
    "apply_url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
    "direct_application": false,
-   "relevance_score": 76,
+   "relevance_score": 73,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -126,9 +126,9 @@
     },
     {
      "factor": "recency",
-     "points": 15,
+     "points": 12,
      "max": 15,
-     "reason": "Posted within 24 hours"
+     "reason": "Posted within 48 hours"
     },
     {
      "factor": "direct_application",
@@ -169,7 +169,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-18T10:27:57Z",
-   "last_verified_at": "2026-12-23T02:08:28Z",
+   "last_verified_at": "2026-12-23T11:22:07Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -238,7 +238,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-17T10:53:42Z",
-   "last_verified_at": "2026-12-23T02:08:28Z",
+   "last_verified_at": "2026-12-23T11:22:07Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -697,77 +697,6 @@
     }
    ],
    "title_tier": 3,
-   "listing_status": "unverified",
-   "closed_at": null,
-   "also_listed_on": []
-  },
-  {
-   "id": "8f66d07d11868d1b",
-   "source_id": "156583",
-   "title": "Cloud Platform Engineer",
-   "company": "Supabase",
-   "location": "Remote (Anywhere)",
-   "location_tags": [
-    "Remote"
-   ],
-   "country": null,
-   "work_arrangement": "remote",
-   "employment_type": "full_time",
-   "experience_level": "mid",
-   "minimum_experience_years": 5,
-   "description": "About the Role As a Cloud Platform Engineer at Supabase, you’ll join Cloud Engineering, part of Engineering Operations, and shape the foundations that let engineering teams build, ship, and operate infrastructure safely and independently across AWS and GCP. This is a role…",
-   "skills": [
-    "aws",
-    "networking",
-    "infrastructure as code",
-    "gcp",
-    "dns"
-   ],
-   "posted_at": "2026-11-23T03:40:28Z",
-   "posted_at_precision": "datetime",
-   "updated_at": null,
-   "discovered_at": "2026-11-27T15:34:37Z",
-   "last_verified_at": "2026-11-30T03:20:11Z",
-   "source": "jobicy",
-   "source_label": "Jobicy",
-   "source_board": "jobicy",
-   "source_url": "https://jobicy.com/jobs/156583-cloud-platform-engineer",
-   "apply_url": "https://jobicy.com/jobs/156583-cloud-platform-engineer",
-   "direct_application": false,
-   "relevance_score": 49,
-   "relevance_breakdown": [
-    {
-     "factor": "title",
-     "points": 26,
-     "max": 35,
-     "reason": "Core cloud, DevOps or SRE role"
-    },
-    {
-     "factor": "entry_level",
-     "points": 8,
-     "max": 25,
-     "reason": "5 yr minimum stated"
-    },
-    {
-     "factor": "skills",
-     "points": 10,
-     "max": 20,
-     "reason": "5 relevant skills mentioned"
-    },
-    {
-     "factor": "recency",
-     "points": 5,
-     "max": 15,
-     "reason": "Posted within 7 days"
-    },
-    {
-     "factor": "direct_application",
-     "points": 0,
-     "max": 5,
-     "reason": "Applies through a third-party board"
-    }
-   ],
-   "title_tier": 2,
    "listing_status": "unverified",
    "closed_at": null,
    "also_listed_on": []
