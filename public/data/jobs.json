@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T02:25:55Z",
+ "generated_at": "2026-12-24T11:22:15Z",
  "jobs": [
   {
    "id": "ae82a666176f21e3",
@@ -27,14 +27,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-22T11:22:25Z",
-   "last_verified_at": "2026-12-24T02:25:55Z",
+   "last_verified_at": "2026-12-24T11:22:15Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking",
    "apply_url": "https://jobicy.com/jobs/156249-database-support-engineer-japanese-speaking",
    "direct_application": false,
-   "relevance_score": 61,
+   "relevance_score": 58,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -56,9 +56,9 @@
     },
     {
      "factor": "recency",
-     "points": 12,
+     "points": 9,
      "max": 15,
-     "reason": "Posted within 48 hours"
+     "reason": "Posted within 72 hours"
     },
     {
      "factor": "direct_application",
@@ -97,14 +97,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-22T11:22:25Z",
-   "last_verified_at": "2026-12-24T02:25:55Z",
+   "last_verified_at": "2026-12-24T11:22:15Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
    "apply_url": "https://jobicy.com/jobs/151014-associate-linux-support-engineer",
    "direct_application": false,
-   "relevance_score": 73,
+   "relevance_score": 70,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -126,9 +126,9 @@
     },
     {
      "factor": "recency",
-     "points": 12,
+     "points": 9,
      "max": 15,
-     "reason": "Posted within 48 hours"
+     "reason": "Posted within 72 hours"
     },
     {
      "factor": "direct_application",
@@ -169,7 +169,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-18T10:27:57Z",
-   "last_verified_at": "2026-12-24T02:25:55Z",
+   "last_verified_at": "2026-12-24T11:22:15Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -279,7 +279,7 @@
     }
    ],
    "title_tier": 3,
-   "listing_status": "active",
+   "listing_status": "unverified",
    "closed_at": null,
    "also_listed_on": []
   },
