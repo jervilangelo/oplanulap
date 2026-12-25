@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T11:27:03Z",
+ "generated_at": "2026-12-25T17:11:45Z",
  "jobs": [
   {
    "id": "1df1df1c16ec4ef1",
@@ -24,14 +24,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-25T02:25:07Z",
-   "last_verified_at": "2026-12-25T11:27:03Z",
+   "last_verified_at": "2026-12-25T17:11:45Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/171231-support-engineer-apac-2",
    "apply_url": "https://jobicy.com/jobs/171231-support-engineer-apac-2",
    "direct_application": false,
-   "relevance_score": 46,
+   "relevance_score": 43,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -53,9 +53,9 @@
     },
     {
      "factor": "recency",
-     "points": 15,
+     "points": 12,
      "max": 15,
-     "reason": "Posted within 24 hours"
+     "reason": "Posted within 48 hours"
     },
     {
      "factor": "direct_application",
@@ -94,7 +94,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-22T11:22:25Z",
-   "last_verified_at": "2026-12-25T11:27:03Z",
+   "last_verified_at": "2026-12-25T17:11:45Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -164,7 +164,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-22T11:22:25Z",
-   "last_verified_at": "2026-12-25T11:27:03Z",
+   "last_verified_at": "2026-12-25T17:11:45Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
