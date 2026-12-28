@@ -1,7 +1,77 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T12:57:04Z",
+ "generated_at": "2026-12-28T20:44:41Z",
  "jobs": [
+  {
+   "id": "3828e39a83803948",
+   "source_id": "172447",
+   "title": "Support Engineer - APAC - FTC",
+   "company": "Kinsta",
+   "location": "Remote (Philippines)",
+   "location_tags": [
+    "Remote"
+   ],
+   "country": "Philippines",
+   "work_arrangement": "remote",
+   "employment_type": "contract",
+   "experience_level": null,
+   "minimum_experience_years": null,
+   "description": "Kinsta is one of the top providers of managed hosting for WordPress, with a growing club of 230,000+ businesses including startups, universities, and Fortune 500 firms. We’re motivated by excellent quality and proud to have received a 97% satisfaction rating from our customers…",
+   "skills": [
+    "linux",
+    "technical support",
+    "git",
+    "dns"
+   ],
+   "posted_at": "2026-12-28T11:00:39Z",
+   "posted_at_precision": "datetime",
+   "updated_at": null,
+   "discovered_at": "2026-12-28T20:44:41Z",
+   "last_verified_at": "2026-12-28T20:44:41Z",
+   "source": "jobicy",
+   "source_label": "Jobicy",
+   "source_board": "jobicy",
+   "source_url": "https://jobicy.com/jobs/172447-support-engineer-apac-ftc",
+   "apply_url": "https://jobicy.com/jobs/172447-support-engineer-apac-ftc",
+   "direct_application": false,
+   "relevance_score": 49,
+   "relevance_breakdown": [
+    {
+     "factor": "title",
+     "points": 14,
+     "max": 35,
+     "reason": "Adjacent infrastructure or support role"
+    },
+    {
+     "factor": "entry_level",
+     "points": 12,
+     "max": 25,
+     "reason": "Experience requirement not stated"
+    },
+    {
+     "factor": "skills",
+     "points": 8,
+     "max": 20,
+     "reason": "4 relevant skills mentioned"
+    },
+    {
+     "factor": "recency",
+     "points": 15,
+     "max": 15,
+     "reason": "Posted within 24 hours"
+    },
+    {
+     "factor": "direct_application",
+     "points": 0,
+     "max": 5,
+     "reason": "Applies through a third-party board"
+    }
+   ],
+   "title_tier": 3,
+   "listing_status": "active",
+   "closed_at": null,
+   "also_listed_on": []
+  },
   {
    "id": "1df1df1c16ec4ef1",
    "source_id": "171231",
@@ -24,7 +94,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-25T02:25:07Z",
-   "last_verified_at": "2026-12-28T12:57:04Z",
+   "last_verified_at": "2026-12-28T20:44:41Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -94,7 +164,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-22T11:22:25Z",
-   "last_verified_at": "2026-12-28T12:57:04Z",
+   "last_verified_at": "2026-12-28T20:44:41Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
@@ -164,7 +234,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-22T11:22:25Z",
-   "last_verified_at": "2026-12-28T12:57:04Z",
+   "last_verified_at": "2026-12-28T20:44:41Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
