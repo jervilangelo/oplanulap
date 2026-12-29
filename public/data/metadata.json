@@ -6,8 +6,8 @@
   "7 4 * * *",
   "7 10 * * *"
  ],
- "last_attempted_sync": "2026-12-29T12:19:22Z",
- "last_successful_sync": "2026-12-29T12:19:22Z",
+ "last_attempted_sync": "2026-12-29T17:52:47Z",
+ "last_successful_sync": "2026-12-29T17:52:47Z",
  "sync_status": "success",
  "enabled_sources": [
   "amazon_jobs",
@@ -26,43 +26,43 @@
    "status": "ok",
    "retrieved": 24,
    "kept": 0,
-   "duration_ms": 390,
+   "duration_ms": 578,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-29T12:19:22Z"
+   "last_success": "2026-12-29T17:52:47Z"
   },
   "greenhouse": {
    "label": "Greenhouse",
    "enabled": true,
    "status": "ok",
-   "retrieved": 3260,
+   "retrieved": 3259,
    "kept": 0,
-   "duration_ms": 5431,
+   "duration_ms": 5809,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-29T12:19:22Z"
+   "last_success": "2026-12-29T17:52:47Z"
   },
   "lever": {
    "label": "Lever",
    "enabled": true,
    "status": "ok",
-   "retrieved": 403,
+   "retrieved": 400,
    "kept": 0,
-   "duration_ms": 8571,
+   "duration_ms": 6439,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-29T12:19:22Z"
+   "last_success": "2026-12-29T17:52:47Z"
   },
   "ashby": {
    "label": "Ashby",
    "enabled": true,
    "status": "ok",
-   "retrieved": 846,
+   "retrieved": 847,
    "kept": 0,
-   "duration_ms": 408,
+   "duration_ms": 436,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-29T12:19:22Z"
+   "last_success": "2026-12-29T17:52:47Z"
   },
   "smartrecruiters": {
    "label": "SmartRecruiters",
@@ -70,21 +70,21 @@
    "status": "ok",
    "retrieved": 12,
    "kept": 0,
-   "duration_ms": 455,
+   "duration_ms": 540,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-29T12:19:22Z"
+   "last_success": "2026-12-29T17:52:47Z"
   },
   "jobicy": {
    "label": "Jobicy",
    "enabled": true,
    "status": "ok",
-   "retrieved": 50,
+   "retrieved": 53,
    "kept": 2,
-   "duration_ms": 613,
+   "duration_ms": 610,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-29T12:19:22Z"
+   "last_success": "2026-12-29T17:52:47Z"
   },
   "remotive": {
    "label": "Remotive",
@@ -92,10 +92,10 @@
    "status": "ok",
    "retrieved": 10,
    "kept": 0,
-   "duration_ms": 105,
+   "duration_ms": 98,
    "message": null,
    "warnings": [],
-   "last_success": "2026-12-29T12:19:22Z"
+   "last_success": "2026-12-29T17:52:47Z"
   },
   "himalayas": {
    "label": "Himalayas",
