@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T02:38:20Z",
+ "generated_at": "2027-01-01T12:37:32Z",
  "jobs": [
   {
    "id": "5a376e6b38e7fc60",
@@ -24,14 +24,14 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-29T12:19:22Z",
-   "last_verified_at": "2027-01-01T02:38:20Z",
+   "last_verified_at": "2027-01-01T12:37:32Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
    "source_url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
    "apply_url": "https://jobicy.com/jobs/172965-support-engineer-apac-weekends-2",
    "direct_application": false,
-   "relevance_score": 40,
+   "relevance_score": 36,
    "relevance_breakdown": [
     {
      "factor": "title",
@@ -53,9 +53,9 @@
     },
     {
      "factor": "recency",
-     "points": 9,
+     "points": 5,
      "max": 15,
-     "reason": "Posted within 72 hours"
+     "reason": "Posted within 7 days"
     },
     {
      "factor": "direct_application",
@@ -94,7 +94,7 @@
    "posted_at_precision": "datetime",
    "updated_at": null,
    "discovered_at": "2026-12-28T20:44:41Z",
-   "last_verified_at": "2027-01-01T02:38:20Z",
+   "last_verified_at": "2027-01-01T12:37:32Z",
    "source": "jobicy",
    "source_label": "Jobicy",
    "source_board": "jobicy",
